@@ -44,14 +44,14 @@ export interface DefaultPreviewImage extends Struct.ComponentSchema {
     image: Schema.Attribute.Media<'images'> &
       Schema.Attribute.SetPluginOptions<{
         i18n: {
-          localized: true;
+          localized: false;
         };
       }>;
   };
 }
 
 declare module '@strapi/strapi' {
-  export module Public {
+  export namespace Public {
     export interface ComponentSchemas {
       'default.page-section': DefaultPageSection;
       'default.preview-image': DefaultPreviewImage;

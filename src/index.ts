@@ -20,6 +20,7 @@ const PUBLIC_READ_CONTENT_TYPES = [
   'manifest',
   'rehabilitation-program',
   'education-capacity-building',
+  'podcast',
 ] as const;
 const PUBLIC_CREATE_CONTENT_TYPES = [
   'event-registration',

@@ -19,9 +19,9 @@
   },
   "dependencies": {
     "@_sh/strapi-plugin-ckeditor": "^7.1.1",
-    "@strapi/plugin-cloud": "5.42.0",
-    "@strapi/plugin-users-permissions": "5.42.0",
-    "@strapi/strapi": "5.42.0",
+    "@strapi/plugin-cloud": "5.65.0",
+    "@strapi/plugin-users-permissions": "5.65.0",
+    "@strapi/strapi": "5.65.0",
     "better-sqlite3": "12.8.0",
     "patch-package": "^8.0.1",
     "react": "^18.0.0",
